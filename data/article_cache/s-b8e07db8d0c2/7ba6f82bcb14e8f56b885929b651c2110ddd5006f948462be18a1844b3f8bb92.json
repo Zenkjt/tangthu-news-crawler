@@ -1,0 +1,14 @@
+{
+  "url": "https://tinhte.vn/thread/giai-phap-ha-tang-ai-dot-pha-cua-nam-adata-trusta-ai-scaler.4198450",
+  "canonical_url": "https://tinhte.vn/thread/giai-phap-ha-tang-ai-dot-pha-cua-nam-adata-trusta-ai-scaler.4198450",
+  "title": "Giải pháp hạ tầng AI đột phá của năm: ADATA TRUSTA AI Scaler",
+  "author": "Tinh tế Bình Chọn",
+  "published_at": "2026-12-09",
+  "body": "ADATA TRUSTA AI Scaler đã được các Mod bình chọn là Giải pháp hạ tầng AI đột phá của năm. Đánh dấu bước chuyển mình mạnh mẽ của ADATA từ một nhà cung cấp linh kiện lưu trữ truyền thống sang giải pháp tích hợp phần cứng và phần mềm toàn diện, TRUSTA AI Scaler ra đời nhằm giải quyết trực diện hai \"nút thắt cổ chai\" lớn nhất trong kỷ nguyên trí tuệ nhân tạo hiện nay: chi phí đầu tư hạ tầng quá đắt đỏ và giới hạn dung lượng bộ nhớ vật lý (VRAM) trên các GPU chuyên dụng.\n\nĐiểm làm nên tính đột phá của giải pháp này nằm ở bộ công cụ phần mềm AI Scaler Toolkit với cơ chế phân bổ động tài nguyên cực kỳ thông minh. Thay vì bắt buộc hệ thống phải phụ thuộc hoàn toàn vào dung lượng VRAM hạn hẹp và đắt tiền của GPU, nền tảng này sẽ tự động điều phối khối lượng công việc của các mô hình ngôn ngữ lớn (LLM) trong quá trình suy luận (inference) và tinh chỉnh (fine-tuning) sang bộ nhớ hệ thống (DRAM) cũng như các ổ cứng SSD PCIe doanh nghiệp tốc độ cao (như dòng TD7P51 ECO PCIe Gen5) ngay khi VRAM chạm ngưỡng.\n\nQuá trình luân chuyển dữ liệu này được tối ưu hóa sâu để giảm thiểu tối đa độ trễ, giúp các doanh nghiệp có thể vận hành những mô hình AI khổng lồ mà vẫn cắt giảm được hơn 50% chi phí triển khai so với kiến trúc chỉ dùng GPU truyền thống. Thậm chí, giải pháp này còn mở rộng khả năng ứng dụng xuống cả các hệ thống AI PC cá nhân chạy vi xử lý Intel Core Ultra khi kết hợp với bộ nhớ dung lượng cao, chứng minh tầm nhìn thực tế và giá trị kinh tế vượt trội của ADATA trong việc phổ cập hạ tầng AI.",
+  "image": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9154330_cover-adata-trusta-ai-scaler.jpg",
+  "id": "46a4cbc821a8b5371436aee075545438",
+  "source_id": "s-b8e07db8d0c2",
+  "discovered_at": "2026-12-21T23:00:56.390181+00:00",
+  "fetched_at": "2026-12-21T23:03:38.684590Z",
+  "expires_at": "2026-12-26T23:03:38.684590Z"
+}

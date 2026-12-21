@@ -1,0 +1,14 @@
+{
+  "url": "https://tinhte.vn/thread/cai-dat-va-su-dung-tinh-nang-cham-thanh-toan-nfc-tren-dong-ho-huawei.4202835",
+  "canonical_url": "https://tinhte.vn/thread/cai-dat-va-su-dung-tinh-nang-cham-thanh-toan-nfc-tren-dong-ho-huawei.4202835",
+  "title": "Cài đặt và sử dụng tính năng chạm thanh toán NFC trên đồng hồ HUAWEI",
+  "author": "Tinh tế; Trung Dt",
+  "published_at": "2026-12-21",
+  "body": "MoMo bổ sung thanh toán chạm NFC trên đồng hồ HUAWEI, thay cho QR chỉ dùng được ở ít điểm bán. Đổi lại, NFC mặc định phải chuyển sang MoMo, ảnh hưởng thẻ ra vào.\n\nTrước đây, MoMo phát hành trên AppGallery cho đồng hồ HUAWEI tính năng hiện mã QR code để thanh toán tại một số cửa hàng. Cách dùng là mở MoMo trên đồng hồ, nhập mã PIN ví, rồi đưa mã QR hoặc barcode cho thu ngân quét. Tuy vậy, do hạn chế không phải là người dùng tự quét mã nên chỉ áp dụng ở rất ít các điểm bán như FamilyMart hay Ministop, những nơi có máy quét mã tại quầy.\n\nTrong khi đó, tính năng NFC là cần thiết nhưng lại vướng phải một vài yếu tố, không phải thuộc về kỹ thuật. Thanh toán chạm mới đúng thói quen dùng đồng hồ: đưa cổ tay lại gần máy POS là xong, không cần mở mã, không phụ thuộc thu ngân có quét được hay không, và mở rộng được tới nhiều điểm bán chấp nhận thanh toán không tiếp xúc hơn hẳn QR.\n\nGiờ đây, bản cập nhật app MoMo mới trên đồng hồ HUAWEI đã bổ sung NFC. Người dùng chỉ cần cập nhật ứng dụng MoMo trên AppGallery, nếu chưa kết nối đồng hồ thì thực hiện quét mã để ghép nối tài khoản theo hướng dẫn. Ai đã dùng MoMo QR trên đồng hồ từ trước thì chỉ cần cập nhật app là có thêm cách thanh toán chạm.\n\nNhưng có một cái phải đánh đổi. Do tính năng NFC thanh toán mặc định là ứng dụng HUAWEI Ví (HUAWEI Wallet), nên khi sử dụng ứng dụng MoMo, người dùng phải để mặc định tính năng NFC dùng với MoMo. Điều này lại gây ra hạn chế với anh em dùng HUAWEI đang sử dụng tính năng access key (thẻ ra vào), khi cần dùng lại phải truy cập app thủ công, thay vì chỉ đưa đồng hồ lại gần đầu đọc như trước.\n\nNói cách khác, người dùng phải chọn ưu tiên: để NFC mặc định cho MoMo để thanh toán chạm cho nhanh, hay giữ HUAWEI Wallet để thẻ ra vào chung cư, thang máy, gửi xe hoạt động tức thì. Đây là điểm anh em nên cân nhắc trước khi bật, nhất là ai đang dùng đồng hồ thay thẻ ra vào hằng ngày.",
+  "image": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9163501_huawei-watch-fit-momo-nfc-2.jpg",
+  "id": "4d852ae69c7a4194eae32239072e6d66",
+  "source_id": "s-b8e07db8d0c2",
+  "discovered_at": "2026-12-21T23:00:56.390181+00:00",
+  "fetched_at": "2026-12-21T23:04:22.766449Z",
+  "expires_at": "2026-12-26T23:04:22.766449Z"
+}
