@@ -1,0 +1,14 @@
+{
+  "url": "https://tinhte.vn/thread/nvidia-ra-nemotron-3-5-decision-8b-model-mo-chuyen-ra-quyet-dinh-cho-ai-agent.4203251",
+  "canonical_url": "https://tinhte.vn/thread/nvidia-ra-nemotron-3-5-decision-8b-model-mo-chuyen-ra-quyet-dinh-cho-ai-agent.4203251",
+  "title": "NVIDIA ra Nemotron 3.5 Decision 8B: model mở chuyên ra quyết định cho AI agent",
+  "author": "Tinh tế; TinhteUpdate",
+  "published_at": "2026-12-16",
+  "body": "Tuần rồi, NVIDIA giới thiệu Nemotron 3.5 Decision, model mở tự quyết định đầu tiên của hãng, với 8 tỷ tham số cùng khả năng tự lựa chọn AI Agent theo vòng lặp nhất định để xử lý vấn đề, còn model lớn xử lý các bước khó.\n\nKhông viết câu trả lời, chỉ chấm xác suất\n\nAgent liên tục phải tự hỏi: dùng công cụ nào, hành động này an toàn không, việc này chuyển cho model lớn hay cho người. Việc bắt model lớn suy luận rồi viết ra từng câu trả lời sẽ rất chậm và tốn chi phí\n\nNemotron 3.5 Decision nhận bằng chứng cần xét, câu hỏi cần quyết và danh sách lựa chọn có sẵn, như có/không hoặc một thang điểm. Model đọc tất cả cùng lúc, trả xác suất cho từng lựa chọn, không sinh văn bản. Xác suất thấp thì chuyển ca khó cho model lớn hơn hoặc cho người.\n\nCó hai chế độ: nhanh, đọc bằng chứng một lần cho nhiều câu hỏi; chính xác, đọc kèm từng câu hỏi, hợp dữ liệu dài. Trên bảng Decision Index, độ trễ trung vị khoảng 18 mili giây mỗi quyết định trên một GPU NVIDIA RTX PRO 6000, thấp nhất trong nhóm 5 đến 10 tỷ tham số.\n\nMở để tự huấn luyện tiếp, nhưng phạm vi hẹp\n\nCrowdStrike, SAP, ServiceNow, Harvey đã dùng model cho kiểm tra an toàn, định tuyến, phân loại công việc. Nhà phát triển tự huấn luyện tiếp trên dữ liệu riêng bằng công thức mở NeMo AutoModel, PyTorch; bản NVFP4, BF16 có trên Hugging Face.\n\nĐánh đổi: model không viết, không suy luận mở, chỉ chọn trong lựa chọn định sẵn. Muốn quyết đúng theo luật riêng, anh em phải định nghĩa rõ lựa chọn, ngưỡng tin cậy, có dữ liệu huấn luyện tiếp.\n\nNguồn: NVIDIA",
+  "image": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9164781_cover.jpg",
+  "id": "b56e7a66de85759370382333e8f27605",
+  "source_id": "s-b8e07db8d0c2",
+  "discovered_at": "2026-12-23T23:01:03.793449+00:00",
+  "fetched_at": "2026-12-23T23:03:20.099990Z",
+  "expires_at": "2026-12-28T23:03:20.099990Z"
+}
