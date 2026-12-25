@@ -1,0 +1,14 @@
+{
+  "url": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+  "canonical_url": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+  "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
+  "author": "Lệ Nguyễn",
+  "published_at": null,
+  "body": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft\n\nKhông học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD.\n\nNguyễn Quốc Việt hiện là sinh viên năm cuối ngành Kỹ thuật dữ liệu, Học viện Công nghệ Bưu chính Viễn thông (PTIT). Đầu tháng này, nam sinh nhận hai thông báo trao thưởng từ Trung tâm Phản ứng An ninh Microsoft (Microsoft Security Response Center – MSRC) thông qua chương trình Bug Bounty.\n\nĐây là chương trình của các tập đoàn công nghệ, nhằm khuyến khích cộng đồng phát hiện, báo cáo lỗ hổng bảo mật, góp phần nâng cao mức độ an toàn của sản phẩm, dịch vụ và bảo vệ người dùng.\n\nĐể được Microsoft ghi nhận và trao thưởng, các phát hiện phải trải qua quá trình thẩm định về mức độ nghiêm trọng, tác động bảo mật và chất lượng báo cáo. Cả hai phát hiện của Việt đều liên quan lỗ hổng thực thi mã từ xa (Remote Code Execution – RCE), được xếp ở mức Critical (nghiêm trọng cao nhất) và Important (quan trọng), tương ứng khoản thưởng 15.000 và 10.000 USD.\n\nViệt cho biết sự ghi nhận từ Microsoft là động lực để tiếp tục học hỏi, nghiên cứu chuyên sâu và đóng góp vào sự an toàn của các hệ thống công nghệ.\n\nKhông theo học chuyên ngành Công nghệ thông tin hay An toàn thông tin, nhưng niềm đam mê lĩnh vực bảo mật thôi thúc Việt tự học, rèn luyện kỹ năng từ những năm đầu đại học. Song song học trên lớp, Việt dành nhiều thời gian theo đuổi Pwn (Binary Exploitation) - lĩnh vực chuyên sâu trong an toàn thông tin, đòi hỏi kiến thức về kiến trúc hệ thống, lập trình mức thấp, tư duy phân tích và kỹ năng thực hành.\n\nTừ các cuộc thi học thuật ở trường, Việt lập đội cùng bạn bè tham gia, tích lũy kinh nghiệm. Năm nay, nam sinh cùng đội tuyển InfosecPTIT giành giải nhất cuộc thi Sinh viên An ninh mạng do Hiệp hội An ninh mạng quốc gia tổ chức.\n\nTS Đinh Trường Duy, giảng viên đồng hành cùng InfosecPTIT, ấn tượng với sự kiên trì, chủ động tự học và chiều sâu tư duy, kỹ năng thực hành của Việt.\n\n\"Những kết quả Việt đạt được không phải là sự may mắn, mà là thành quả của hàng trăm giờ tự nghiên cứu nghiêm túc\", TS Duy nói.\n\nNguyễn Quốc Việt, sinh viên Học viện Công nghệ Bưu chính Viễn thông. Ảnh: PTIT Fanpage\n\nLệ Nguyễn",
+  "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/Quoc-Viet-1798125299-5598-1798128646.png?w=1020&h=0&q=100&dpr=1&fit=crop&s=Jo0by4DvJ0ipVa6GSQ8CAg",
+  "id": "2f92fd24fb500087fc4ba6b1981cc804",
+  "source_id": "s-d18f41563365",
+  "discovered_at": "2026-12-25T06:00:41.585999+00:00",
+  "fetched_at": "2026-12-25T06:01:54.459787Z",
+  "expires_at": "2026-12-30T06:01:54.459787Z"
+}
