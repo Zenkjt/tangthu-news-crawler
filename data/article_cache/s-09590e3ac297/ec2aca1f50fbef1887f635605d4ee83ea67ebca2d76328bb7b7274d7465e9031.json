@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/may-tinh-luong-tu-la-gi-ma-the-gioi-vua-mong-cho-vua-lo-so-18526121609325937.htm",
+  "canonical_url": "https://thanhnien.vn/may-tinh-luong-tu-la-gi-ma-the-gioi-vua-mong-cho-vua-lo-so-18526121609325937.htm",
+  "title": "Máy tính lượng tử là gì mà thế giới vừa mong chờ vừa lo sợ?",
+  "author": "Thanhnien Vn; TT Phát triển Nội dung số",
+  "published_at": "2026-12-16",
+  "body": "Máy tính thông thường lưu dữ liệu bằng bit, mỗi bit chỉ là 0 hoặc 1. Máy tính lượng tử dùng qubit, có thể mang cả hai trạng thái cùng lúc như đồng xu đang quay, gọi là trạng thái chồng chập. Đặc tính này giúp sức mạnh của máy tính lượng tử tăng theo cấp số nhân. Một máy tính lượng tử 300 qubit chứa nhiều khả năng hơn số nguyên tử trong vũ trụ quan sát được.\n\nTuy vậy, qubit cực kỳ mong manh. Chỉ một rung động hay chút nhiệt cũng làm chúng tính sai, nên máy phải được làm lạnh tới gần -273°C. Một trong những lý do khác khiến máy tính lượng tử chưa phổ biến là các nhà khoa học vẫn đang phải đối mặt thách thức sửa lỗi.\n\nThế mạnh thật sự của máy lượng tử là mô phỏng phân tử, giúp tìm thuốc mới, pin bền hơn, vật liệu nhẹ hơn. Mặt trái là công nghệ này có thể phá mã hóa RSA đang bảo vệ Internet. Ước tính số qubit cần thiết đã giảm từ 20 triệu (2019) xuống dưới 1 triệu (2025). Trước những tiến bộ của công nghệ, ngày 2.12, NSA kêu gọi chuyển ngay sang mã hóa chống lượng tử.\n\nCuộc đua máy tính lượng tử đang nằm trong tay các công ty công nghệ lớn. Google có chip Willow 105 qubit, IBM nhắm tới máy chịu lỗi Starling vào năm 2029. Trong khi đó, Trung Quốc bắt đầu thương mại hóa máy Zuchongzhi 3.0 qua đám mây.\n\nTuy nhiên, các tính toán và ước lượng kỷ lục về máy tính lượng tử vẫn còn gây tranh cãi. Năm 2019, khi Google nói với bài toán siêu máy tính cần 10.000 năm để giải, chip lượng tử Sycamore có thể hoàn thành trong hơn 3 phút. Tuy nhiên, IBM cho rằng với bài toán Google nói đến siêu máy tính chỉ cần 2,5 ngày chứ không phải 10.000 năm. Điều này khiến giới quan sát phải xem xét lại về các cảnh báo cũng như sức mạnh thực sự của máy tính lượng tử.\n\nDù vậy, người dùng vẫn chưa cần hoảng loạn. Máy tính lượng tử mạnh nhất mới có vài trăm qubit và chưa ai công bố phá được RSA-2048. Từ giờ đến khi máy tính lượng tử được thương mại hóa, các nền tảng cũng đã dịch chuyển dần sang công nghệ hậu lượng tử.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/16/may-tinh-luong-tu-la-gi-thumbnail-17973877388041278238828-24-0-862-1600-crop-1797387758981506328039.png",
+  "id": "455e8e68a31be9d6e1d79b98e417bf5c",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-26T15:03:24.831532+00:00",
+  "fetched_at": "2026-12-26T15:05:25.231770Z",
+  "expires_at": "2026-12-31T15:05:25.231770Z"
+}
