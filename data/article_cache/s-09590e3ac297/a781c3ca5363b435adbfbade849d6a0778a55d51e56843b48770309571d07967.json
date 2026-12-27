@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/gpt-63-astra-giup-tai-tao-tieng-nhac-tu-hinh-anh-dia-than-185261227120714592.htm",
+  "canonical_url": "https://thanhnien.vn/gpt-63-astra-giup-tai-tao-tieng-nhac-tu-hinh-anh-dia-than-185261227120714592.htm",
+  "title": "GPT-6.3 Astra giúp tái tạo tiếng nhạc từ hình ảnh đĩa than",
+  "author": "Thanhnien Vn; Khải Minh",
+  "published_at": "2026-12-27",
+  "body": "Theo TechRadar, lập trình viên Matt Beton đã dùng GPT-6.3 Astra để hỗ trợ xây dựng phần mềm tái tạo âm thanh từ video quay một đĩa than đang xoay. Dữ liệu đầu vào là hình ảnh những rãnh nhỏ trên bề mặt đĩa, được ghi lại bằng iPhone 17 Pro Max.\n\nKết quả được tác giả mô tả là âm thanh có thể nhận ra. Tuy nhiên, thử nghiệm cần nhiều công đoạn xử lý hình ảnh và tín hiệu, thay vì chỉ gửi video vào ChatGPT rồi yêu cầu phát lại bản nhạc.\n\nĐĩa than lưu âm thanh bằng những biến đổi rất nhỏ trong rãnh xoắn trên bề mặt. Khi phát theo cách thông thường, kim đọc chuyển động theo rãnh và hệ thống chuyển dao động thành tín hiệu điện. Phần mềm của Beton tìm cách suy ra tín hiệu từ hình dạng rãnh.\n\nĐể ghi hình, Beton dùng camera góc siêu rộng ở chế độ quay cận cảnh, độ phân giải 4K và tốc độ 60 khung hình/giây. Điện thoại được đặt gần mặt đĩa, dưới đèn LED sáng. Tốc độ màn trập 1/8.000 giây giúp hạn chế nhòe do chuyển động.\n\nSau đó, phần mềm xác định vị trí rãnh, căn chỉnh các khung hình và ghép dữ liệu thành tín hiệu âm thanh liên tục. Một bước xử lý bằng phép biến đổi Fourier nhanh, công cụ phân tích các thành phần tần số, được sử dụng để giảm nhiễu.\n\nTrong thử nghiệm này, GPT-6.3 Astra hỗ trợ phần lập trình và toán học. Việc đưa trực tiếp video vào mô hình chưa tạo ra kết quả tương tự. Vì vậy, đây là một dự án phần mềm có AI hỗ trợ, chưa phải tính năng phát đĩa than tích hợp trong ChatGPT.\n\nOpenAI cho biết GPT-6.3 Astra có khả năng xử lý âm thanh và video, cùng những cải tiến về lập trình. Tuy nhiên, công bố chung của hãng không phải phép kiểm chứng độc lập cho chất lượng âm thanh trong thử nghiệm của Beton.\n\nViệc đọc âm thanh bằng hình ảnh cũng đã được nghiên cứu từ trước. Thư viện Quốc hội Mỹ sử dụng hệ thống IRENE để trích xuất âm thanh từ các bản ghi lịch sử. Theo Trung tâm Bảo tồn tài liệu Đông Bắc Mỹ, công nghệ này chụp cấu trúc rãnh ở độ phân giải cao rồi dùng phần mềm tạo tệp âm thanh.\n\nBeton hiện xem dự án là thử nghiệm chứng minh tính khả thi. Tác giả đã công bố mã nguồn và đề xuất cải thiện chất lượng ảnh, cũng như giảm tốc độ quay của đĩa để hạn chế nhòe khi ghi hình.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/screenshot-2026-12-27-120202-17983477330511765086636-31-0-357-622-crop-17983477445341208406175.png",
+  "id": "27ed56fe04aa434705fad6b0f5e43a2f",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-27T06:01:00.865820+00:00",
+  "fetched_at": "2026-12-27T06:04:19.181618Z",
+  "expires_at": "2027-01-01T06:04:19.181618Z"
+}
