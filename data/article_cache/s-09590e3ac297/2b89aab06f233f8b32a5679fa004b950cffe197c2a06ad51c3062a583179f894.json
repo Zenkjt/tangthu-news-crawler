@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-185261227133250934.htm",
+  "canonical_url": "https://thanhnien.vn/microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-185261227133250934.htm",
+  "title": "Microsoft giúp SSD NVMe trên Windows 11 nhanh hơn",
+  "author": "Thanhnien Vn; Phong Đỗ",
+  "published_at": "2026-12-27",
+  "body": "Microsoft dự kiến đưa trình điều khiển từ Windows Server sang Windows 11 để khắc phục việc giao tiếp ổ SSD NVMe qua hệ thống dành cho ổ cứng cơ quay. Tại hội nghị Future of Memory and Storage tháng 8, quản lý kỹ thuật Greg Garbern cho biết hệ điều hành sẽ nhận \"chính xác cùng đoạn mã, cùng chức năng\" như tùy chọn bật trên Windows Server 2025 khoảng một năm nay.\n\nTrình điều khiển SSD NVMe từ Windows Server sắp có mặt trên Windows 11\n\nHiện Windows 11 vẫn chuyển mọi lệnh đọc, ghi thành lệnh SCSI từ thập niên 1980 rồi dịch lại sang định dạng SSD hiểu được, điều này gây tốn thời gian xử lý cho CPU. Thiết lập cũ còn mặc định hàng đợi duy nhất, dù NVMe hỗ trợ tới 64.000 hàng đợi. Trình điều khiển mới bỏ qua bước trung gian và có thể cấp mỗi nhân CPU một hàng đợi riêng tới SSD.\n\nSo với Windows Server 2022, thử nghiệm máy chủ của Microsoft cho thấy trình điều khiển mới xử lý nhiều hơn tới 80% lượt đọc ngẫu nhiên nhỏ mỗi giây, giảm khoảng 45% chu kỳ CPU mỗi lượt. Khi StorageReview thử bật, tắt tính năng trên Server 2025, đọc ngẫu nhiên 4K tăng khoảng 65%, còn ghi ngẫu nhiên gần như không đổi. Do máy tính gia đình hiếm khi vận hành SSD nặng nề đến vậy, nên người dùng cũng không cần quá kỳ vọng game tải nhanh hơn nhiều.\n\nCách nay một năm, thủ thuật chỉnh Registry từng ép bật trình điều khiển này trên Windows 11, với mức cải thiện thực tế ban đầu ở một số thử nghiệm gần 10% đến 15%. Về bản chính thức, ông Garbern cho biết kế hoạch là đưa tính năng vào Insider Preview trước cuối năm 2026, song năm sắp khép lại mà vẫn chưa có dấu hiệu nào nên mốc khả dĩ nhất là tháng 1 hoặc tháng 2 tới.\n\nBản nâng cấp này thuần túy về phần mềm nên người đang sở hữu SSD NVMe không cần mua thêm gì để hưởng lợi. Tuy nhiên, nếu dựa theo Server, các ổ đĩa đang chạy trình điều khiển NVMe riêng của nhà sản xuất thay vì của Microsoft sẽ không thấy sự khác biệt.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/tnw-lexar-ssd-in-hand-1798353592532532396300-44-0-826-1493-crop-1798353668021112963032.png",
+  "id": "1de92511acecaa062f8d380e5ed46222",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-27T23:01:10.911189+00:00",
+  "fetched_at": "2026-12-27T23:04:22.099342Z",
+  "expires_at": "2027-01-01T23:04:22.099342Z"
+}
