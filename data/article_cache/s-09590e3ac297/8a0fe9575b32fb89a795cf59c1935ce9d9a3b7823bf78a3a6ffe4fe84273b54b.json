@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/hai-thu-pham-khien-ung-dung-samsung-galaxy-lien-tuc-tai-lai-tu-dau-185261229152428553.htm",
+  "canonical_url": "https://thanhnien.vn/hai-thu-pham-khien-ung-dung-samsung-galaxy-lien-tuc-tai-lai-tu-dau-185261229152428553.htm",
+  "title": "Hai thủ phạm khiến ứng dụng Samsung Galaxy liên tục tải lại từ đầu",
+  "author": "Thanhnien Vn; Phong Đỗ",
+  "published_at": "2026-12-29",
+  "body": "Samsung đã triển khai tính năng 'RAM Plus' kể từ One UI 3, bắt đầu trên Galaxy A52s 5G rồi mở rộng sang dòng giá rẻ và cao cấp. Tính năng này sẽ sử dụng một phần bộ nhớ trong làm bộ nhớ ảo, không thêm RAM vật lý và không đơn thuần chuyển mọi ứng dụng nhàn rỗi khỏi RAM. Khi áp lực bộ nhớ cao, nền tảng Android vẫn đóng tiến trình nền có độ ưu tiên thấp, từ đó làm trình duyệt tải lại từ đầu, mất vị trí cuộn và nội dung chưa lưu trong biểu mẫu.\n\nVì sao RAM Plus lại khiến Samsung Galaxy phải tải lại ứng dụng từ đầu?\n\nTừ One UI 5.0, Samsung thêm nút gạt tắt hoàn toàn RAM Plus. Trên máy tương đối mới, người dùng vào Settings > Battery and device care > Memory hoặc tìm RAM Plus trong menu cài đặt, rồi khởi động lại máy. Trong thử nghiệm của trang công nghệ How To Geek, thiết bị Galaxy đã không còn tốn thời gian chuyển ứng dụng nền ra bộ nhớ flash; trình duyệt, nhắn tin, game và bản đồ giữ nguyên chỗ dừng, cả vị trí cuộn, không còn tải lại từ đầu.\n\nKết quả ở từng máy có thể khác nhau tùy dung lượng RAM vật lý, phiên bản One UI, tốc độ bộ nhớ lưu trữ và thói quen đa nhiệm. Tác giả của bài thử nghiệm cũng thường khởi động lại máy và đóng ứng dụng không dùng. Trên điện thoại Galaxy đời cũ ít RAM vật lý, việc tắt RAM Plus có thể khiến máy hoạt động tệ hơn.\n\nBên cạnh đó, One UI còn có lớp quản lý chạy nền riêng bên trong Device Care. Tính năng quản lý nguồn điện thích ứng đưa ứng dụng không dùng trong 3 ngày vào danh sách nghỉ (Sleeping apps) để chặn tác vụ nền khi tắt màn hình. Sau 16 ngày, chúng sang nghỉ sâu (Deep sleeping apps), bị đóng băng ngay khi rời nền trước và vô hiệu hóa mọi tác vụ nền cùng thông báo nhắc nhở.\n\nNếu ứng dụng yêu thích vẫn bị tải lại từ đầu sau khi tắt RAM Plus, bạn hãy thử vào Settings > Battery and device care > Battery > Background usage limits để gỡ nó khỏi 'Sleeping apps', 'Deep sleeping apps' hoặc thêm vào 'Never sleeping apps'.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/29/samsung-pop-up-view-179853261693528178851-0-0-838-1600-crop-1798533717637718511887.jpg",
+  "id": "b7e6c0f2f1810ec502699b9df8fa3cf7",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-29T23:00:57.484652+00:00",
+  "fetched_at": "2026-12-29T23:03:37.998314Z",
+  "expires_at": "2027-01-03T23:03:37.998314Z"
+}
