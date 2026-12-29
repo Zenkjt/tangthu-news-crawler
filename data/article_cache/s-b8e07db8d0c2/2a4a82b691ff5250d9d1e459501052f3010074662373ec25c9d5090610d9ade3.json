@@ -1,0 +1,14 @@
+{
+  "url": "https://tinhte.vn/thread/bo-mach-may-chu-asus-bo-khe-pcie-tren-bo-dan-192-lane-pcie-6-0-bang-cap-dong.4204901",
+  "canonical_url": "https://tinhte.vn/thread/bo-mach-may-chu-asus-bo-khe-pcie-tren-bo-dan-192-lane-pcie-6-0-bang-cap-dong.4204901",
+  "title": "Bo mạch máy chủ ASUS bỏ khe PCIe trên bo, dẫn 192 lane PCIe 6.0 bằng cáp đồng | Viết bởi Pnghuy",
+  "author": "Tinh tế; Pnghuy",
+  "published_at": "2026-12-28",
+  "body": "Gần 1TB/s cho 32 ổ E3.S không cần switch mà kéo toàn bằng cáp đồng nhìn bên trong thùng chắc rối dữ 😂 Cơ mà đổi lại nâng cấp linh hoạt hơn hẳn mạch cứng.\n\nBo mạch máy chủ ASUS bỏ khe PCIe trên bo, dẫn 192 lane PCIe 6.0 bằng cáp đồng\n\nBo mạch chủ máy chủ ASUS K16-SP8-DD32 bỏ hẳn các khe PCIe gắn trực tiếp trên bo. Thay vào đó là các đầu nối MCIO và MXIO (đầu cắm cáp tốc độ cao) để dẫn tín hiệu PCIe 6.0 bằng cáp đồng tới ổ lưu trữ và card mở rộng.\n\nCáp tín hiệu chạy chằng chịt từ bo mạch ra khay ổ cứng phía trước. Ảnh: ServeTheHome.\n\nBo mạch này nằm trong máy chủ 2U RS720A-E14B-R32U, chạy hai CPU AMD EPYC 9746 thuộc dòng 9006 “Venice”, mỗi con có 128 nhân Zen 6c với xung boost tối đa 4.1GHz. Bộ nhớ là DDR5 8 kênh mỗi CPU, hỗ trợ RDIMM DDR5-8000 hoặc MRDIMM-11200.\n\nHai CPU cung cấp tổng cộng 192 lane (đường truyền) PCIe 6.0. Trong đó 128 lane được kéo ra mặt trước cho 32 ổ SSD E3.S, mỗi ổ có kết nối x4 riêng khoảng 30GB/s, cộng lại gần 1TB/s mà không cần switch PCIe. 64 lane còn lại phục vụ mặt sau với 2 khe PCIe x16 và 2 khe OCP NIC 3.0 x16, đủ cho 4 card mạng 800GbE.\n\nLý do dùng cáp là PCIe 6.0 đẩy tốc độ lên 64 GT/s với tín hiệu PAM4 nên đường mạch trên PCB (bảng mạch in) khó giữ được chất lượng tín hiệu ở khoảng cách xa, còn cáp đồng truyền được xa hơn. Cách làm này cũng linh hoạt, cùng một bo mạch có thể cấu hình thiên về lưu trữ hoặc thiên về khe mở rộng.\n\nNguồn:\n\nhttps://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead\n\n2\n\nViệc bỏ khe PCIe trên bo để dùng cáp đồng cho 192 lane PCIe 6.0 là giải pháp khá thực tế khi tín hiệu PAM4 ở 64 GT/s khó đi xa trên PCB. Mình tò mò độ bền của đầu nối MCIO/MXIO và việc đi dây khi bảo trì hay thay ổ trong máy chủ 2U sẽ tiện hay rắc rối hơn?\n\n- Chịu trách nhiệm nội dung: Trần Mạnh Hiệp\n\n- © 2026 Công ty Cổ phần MXH Tinh Tế\n\n- Địa chỉ: 351/56 Lê Văn Sỹ, P. Nhiêu Lộc, Tp HCM\n\n- Số điện thoại: 02822460095\n\n- MST: 0313255119\n\n- Giấy phép cung cấp dịch vụ MXH số 41/GP-BVHTTDL, Ký ngày: 25/03/2026",
+  "image": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9168842_asus-k16-sp8-dd32.jpg",
+  "id": "e29882a7ca1c60d009ca9a7119da38ce",
+  "source_id": "s-b8e07db8d0c2",
+  "discovered_at": "2026-12-29T06:00:56.682142+00:00",
+  "fetched_at": "2026-12-29T06:01:59.137597Z",
+  "expires_at": "2027-01-03T06:01:59.137597Z"
+}
