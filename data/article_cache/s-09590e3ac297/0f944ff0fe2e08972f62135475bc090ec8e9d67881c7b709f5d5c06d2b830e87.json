@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/cong-cu-giup-macos-co-the-chay-tren-ipad-va-iphone-doi-cu-185261230111146249.htm",
+  "canonical_url": "https://thanhnien.vn/cong-cu-giup-macos-co-the-chay-tren-ipad-va-iphone-doi-cu-185261230111146249.htm",
+  "title": "Công cụ giúp macOS có thể chạy trên iPad và iPhone đời cũ",
+  "author": "Thanhnien Vn; Phong Đỗ",
+  "published_at": "2026-12-30",
+  "body": "Một người dùng GitHub tên Leviidev mới đây đã tạo ra công cụ Henge, có khả năng giúp một số mẫu iPhone và iPad chạy được macOS. Khác với iPhone Mirroring, công cụ này vận hành trực tiếp trên phần cứng di động, sử dụng GPU ảo cùng biên dịch tức thời (JIT) để giả lập chip Mac. Theo trang iThinkDifferent, các nỗ lực trước đây phải jailbreak máy, còn Henge không đòi hỏi điều đó.\n\nChạy macOS trên iPhone qua cổng USB-C ra màn hình rời thực tế ra sao?\n\nHenge tận dụng cổng USB-C hỗ trợ DisplayPort để xuất hình ra màn hình ngoài và chuyển về màn hình máy khi ngắt kết nối. Lúc này, thiết bị làm bàn di chuột, bàn phím hoặc dùng kèm Magic Keyboard cho iPad và bàn phím Bluetooth. Trên iPhone 17 Pro, Leviidev đã chạy Safari lẫn Discord, trong đó Discord mở trong khoảng 15 giây, có thể đăng nhập và gửi tin nhắn.\n\nTheo hướng dẫn chính thức, máy cần iOS hoặc iPadOS 17 trở lên cùng chip từ A14 hoặc M1. Bản macOS Sequoia cần 43 GB bộ nhớ (17 GB sẽ được lấy lại sau khi xóa file tải), riêng hai bản Sonoma và Ventura nhẹ hơn. Do không có trên App Store, người dùng cần AltStore, SideStore hoặc TrollStore Lite (cần jailbreak) để cài tệp Henge.ipa hay Henge.tipa tải từ GitHub, bật JIT, giữ ứng dụng mở và cắm sạc.\n\nTác giả Leviidev khuyến nghị dùng phiên bản Sequoia 15.6.1 và cho biết Tahoe 26.6.2, macOS 27.2, Sonoma 14.6.1 cùng Ventura 13.6 cũng có thể chạy được, riêng bản Monterey chưa được cung cấp vì bị lỗi không hiện màn hình nền. Tác giả đã thử trên iPhone 17 Pro nhưng chưa kiểm tra iPad, dù một người dùng Reddit cho biết đã chạy được trên iPhone 11 dùng chip A13.\n\nVì là giả lập, tốc độ của Henge chậm hơn máy Mac thật và hiện lỗi khi đăng nhập Tài khoản Apple trong macOS. Ngoài ra, phần mềm còn ghi nhận tình trạng màn hình đen sau logo Apple trên iOS và iPadOS 17, cũng như trang Safari có thể bị trắng trơn trên macOS 27.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/30/henge-macos-emulator-ipad-hero-17986052007081519938342-154-0-887-1400-crop-1798605280795701751813.jpg",
+  "id": "e02c8777d65effb92e49ea1ed287763f",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-30T23:01:00.719427+00:00",
+  "fetched_at": "2026-12-30T23:05:16.855077Z",
+  "expires_at": "2027-01-04T23:05:16.855077Z"
+}
