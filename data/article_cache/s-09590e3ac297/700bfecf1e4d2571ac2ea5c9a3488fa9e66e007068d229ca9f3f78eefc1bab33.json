@@ -1,0 +1,14 @@
+{
+  "url": "https://thanhnien.vn/ung-dung-claude-bi-phat-hien-am-tham-quet-he-thong-tren-pc-nguoi-dung-185261229163053638.htm",
+  "canonical_url": "https://thanhnien.vn/ung-dung-claude-bi-phat-hien-am-tham-quet-he-thong-tren-pc-nguoi-dung-185261229163053638.htm",
+  "title": "Ứng dụng Claude bị phát hiện âm thầm quét hệ thống trên PC người dùng",
+  "author": "Thanhnien Vn; Phong Đỗ",
+  "published_at": "2026-12-30",
+  "body": "Theo Neowin, Addy Osmani, người làm việc trong dự án Claude Code tại Anthropic, xác nhận Claude Desktop tích hợp sẵn mô-đun kiểm tra thiết bị Umber Finch, bị một số người dùng trên mạng gắn mác phần mềm độc hại.\n\nAnthropic xác nhận Claude Desktop từng âm thầm kiểm tra PC người dùng\n\nTheo ông, mô-đun được đưa vào \"một số tài khoản Claude Desktop nhằm giúp chúng tôi phát hiện các 'trang trại' tài khoản và những người bán lại quyền truy cập Claude, vốn vi phạm chính sách của chúng tôi\".\n\nĐể trấn an người dùng, ông Osmani cho biết Umber Finch không đọc các cuộc trò chuyện Claude và hiện đã bị tắt. Nếu mô-đun vượt qua giai đoạn thử nghiệm để áp dụng chính thức, Anthropic sẽ chia sẻ thêm về cách thức hoạt động của nó.\n\nUmber Finch được phát hiện qua LiteLoaderCC, công cụ do một người dùng Trung Quốc tạo ra sau nhiều lần bị Anthropic khóa tài khoản. Công cụ cho phép chạy các plugin như Anti-Check để phát hiện thành phần như Umber Finch và cho biết dữ liệu nào đang được gửi về Anthropic.\n\nTheo phân tích của người dùng WildVariable01, Umber Finch chạy 153 truy vấn hệ thống và tạo báo cáo chứa 136 trường dữ liệu. Thông tin thu thập gồm cài đặt vị trí và ngôn ngữ, mã định danh thiết bị duy nhất, phần cứng máy tính, mạng và proxy, hoạt động người dùng, trạng thái hệ thống và bảo mật Windows, môi trường máy ảo và máy chủ đám mây, môi trường ứng dụng khách và môi trường thực thi, cùng thông tin Claude Code CLI.\n\nDù Umber Finch dường như âm thầm thu thập quá nhiều thông tin, công ty ít nhất đã thừa nhận thực hiện các bước kiểm tra đó. Lý do ngăn chặn lạm dụng được đánh giá là hợp lý, nhưng điều Anthropic lẽ ra nên thay đổi là công khai minh bạch khi thu thập hàng loạt dữ liệu từ người dùng. Hiện công ty cho biết hoạt động thu thập đã tạm dừng và sẽ chia sẻ thêm nếu quyết định sử dụng trong tương lai.",
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/29/claude-1798536763974789954052-21-0-649-1200-crop-1798536811492488163974.jpg",
+  "id": "d38f56ff7e528bcac0b834fb50ad6a15",
+  "source_id": "s-09590e3ac297",
+  "discovered_at": "2026-12-30T06:01:08.179752+00:00",
+  "fetched_at": "2026-12-30T06:04:17.432910Z",
+  "expires_at": "2027-01-04T06:04:17.432910Z"
+}
